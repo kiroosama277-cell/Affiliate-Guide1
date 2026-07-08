@@ -1,0 +1,11 @@
+{
+  "supportEmail": "Support@partners1xbet.com",
+  "affiliateManager": {
+    "telegram": "https://t.me/your_affiliate_manager",
+    "whatsapp": "https://wa.me/10000000000"
+  },
+  "registrationUrl": "https://1xbetpartners.com/register",
+  "socialProof": {
+    "telegramChannel": "https://t.me/your_channel"
+  }
+}

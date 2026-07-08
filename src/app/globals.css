@@ -1,0 +1,257 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  /* Geist for Latin, Cairo for Arabic — auto fallback handled by font feature settings */
+  --font-sans: var(--font-geist), var(--font-inter), var(--font-cairo), system-ui, sans-serif;
+}
+
+/* ============ LIGHT MODE — Apple/Notion clean ============ */
+:root {
+  --radius: 0.875rem;
+  --background: #FFFFFF;
+  --foreground: #0A0A0B;
+  --card: rgba(255, 255, 255, 0.7);
+  --card-foreground: #0A0A0B;
+  --popover: rgba(255, 255, 255, 0.95);
+  --popover-foreground: #0A0A0B;
+  --primary: #0A0A0B;
+  --primary-foreground: #FFFFFF;
+  --secondary: rgba(0, 0, 0, 0.025);
+  --secondary-foreground: #0A0A0B;
+  --muted: rgba(0, 0, 0, 0.03);
+  --muted-foreground: #6B7280;
+  --accent: #111111;
+  --accent-foreground: #FFFFFF;
+  --success: #059669;
+  --warning: #D97706;
+  --destructive: #DC2626;
+  --border: rgba(0, 0, 0, 0.08);
+  --input: rgba(0, 0, 0, 0.04);
+  --ring: rgba(0, 0, 0, 0.25);
+
+  /* Glass layers */
+  --glass-bg: linear-gradient(135deg, rgba(255,255,255,0.78) 0%, rgba(255,255,255,0.55) 100%);
+  --glass-bg-strong: linear-gradient(135deg, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.72) 100%);
+  --glass-border: rgba(0, 0, 0, 0.06);
+  --glass-shadow: 0 1px 0 0 rgba(255,255,255,0.6) inset, 0 4px 24px -8px rgba(0,0,0,0.06);
+  --glass-shadow-hover: 0 1px 0 0 rgba(255,255,255,0.8) inset, 0 16px 40px -12px rgba(0,0,0,0.10);
+
+  /* Grid + orbs — very subtle */
+  --grid-line: rgba(0, 0, 0, 0.025);
+  --orb-1: rgba(120, 120, 130, 0.10);
+  --orb-2: rgba(140, 140, 145, 0.08);
+  --orb-3: rgba(110, 110, 120, 0.06);
+
+  /* Premium easing */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quint: cubic-bezier(0.83, 0, 0.17, 1);
+}
+
+/* ============ DARK MODE — Linear/Vercel premium ============ */
+.dark {
+  --background: #08080A;
+  --foreground: #F4F4F5;
+  --card: rgba(255, 255, 255, 0.022);
+  --card-foreground: #F4F4F5;
+  --popover: rgba(12, 12, 14, 0.95);
+  --popover-foreground: #F4F4F5;
+  --primary: #F4F4F5;
+  --primary-foreground: #08080A;
+  --secondary: rgba(255, 255, 255, 0.035);
+  --secondary-foreground: #F4F4F5;
+  --muted: rgba(255, 255, 255, 0.035);
+  --muted-foreground: #9CA3AF;
+  --accent: #E5E5E5;
+  --accent-foreground: #08080A;
+  --success: #34D399;
+  --warning: #FBBF24;
+  --destructive: #F87171;
+  --border: rgba(255, 255, 255, 0.07);
+  --input: rgba(255, 255, 255, 0.05);
+  --ring: rgba(255, 255, 255, 0.30);
+
+  --glass-bg: linear-gradient(135deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.015) 100%);
+  --glass-bg-strong: linear-gradient(135deg, rgba(255,255,255,0.07) 0%, rgba(255,255,255,0.025) 100%);
+  --glass-border: rgba(255, 255, 255, 0.07);
+  --glass-shadow: 0 1px 0 0 rgba(255,255,255,0.03) inset, 0 4px 24px -8px rgba(0,0,0,0.5);
+  --glass-shadow-hover: 0 1px 0 0 rgba(255,255,255,0.06) inset, 0 16px 40px -12px rgba(0,0,0,0.6);
+
+  --grid-line: rgba(255, 255, 255, 0.022);
+  --orb-1: rgba(160, 160, 170, 0.08);
+  --orb-2: rgba(140, 140, 150, 0.06);
+  --orb-3: rgba(120, 120, 130, 0.05);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    background: var(--background);
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "kern", "ss01", "cv11";
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.011em;
+    transition: background-color 0.4s var(--ease-out-expo), color 0.4s var(--ease-out-expo);
+  }
+  /* Arabic typography refinements */
+  [lang="ar"], [dir="rtl"] {
+    font-family: var(--font-cairo), var(--font-geist), system-ui, sans-serif;
+    letter-spacing: 0;
+    line-height: 1.7;
+  }
+  [dir="ltr"] { text-align: left; }
+  [dir="rtl"] { text-align: right; }
+
+  /* Headings — slightly tighter */
+  h1, h2, h3, h4 {
+    letter-spacing: -0.025em;
+  }
+  [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
+    letter-spacing: 0;
+  }
+
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--muted-foreground);
+  }
+  ::selection {
+    background: var(--foreground);
+    color: var(--background);
+  }
+}
+
+@layer utilities {
+  /* Glassmorphism — refined, subtle */
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+  .glass-hover {
+    transition: all 0.5s var(--ease-out-expo);
+  }
+  .glass-hover:hover {
+    background: var(--glass-bg-strong);
+    border-color: var(--muted-foreground);
+    transform: translateY(-3px);
+    box-shadow: var(--glass-shadow-hover);
+  }
+  .glass-strong {
+    background: var(--glass-bg-strong);
+    backdrop-filter: blur(32px) saturate(180%);
+    -webkit-backdrop-filter: blur(32px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+
+  /* Topic color accents — minimal, only used for active topic highlight */
+  .accent-glow {
+    box-shadow: 0 0 0 1px var(--topic-color, var(--border)),
+                0 12px 40px -8px var(--topic-color-soft, rgba(120, 120, 130, 0.25));
+  }
+
+  /* Text gradients — refined grayscale, not rainbow */
+  .text-gradient {
+    background: linear-gradient(180deg, var(--foreground) 0%, var(--muted-foreground) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .text-gradient-soft {
+    background: linear-gradient(180deg, var(--foreground) 0%, var(--muted-foreground) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    opacity: 0.85;
+  }
+
+  /* Grid overlay — extremely subtle */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+  .bg-dots {
+    background-image: radial-gradient(var(--grid-line) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* Aurora orbs — calm, monochrome */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(100px);
+    pointer-events: none;
+    will-change: transform;
+    opacity: 0.5;
+  }
+
+  .inner-border {
+    box-shadow: inset 0 0 0 1px var(--glass-border);
+  }
+
+  .cursor-arrow {
+    width: 18px;
+    height: 18px;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+  }
+
+  .noise-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.2;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' /></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.4'/></svg>");
+  }
+
+  /* Premium easing utilities for inline use */
+  .ease-premium {
+    transition-timing-function: var(--ease-out-expo);
+  }
+}
+

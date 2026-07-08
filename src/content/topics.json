@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "brand": "Affiliate Guide",
+    "tagline": { "ar": "كل عملية مشروحة بصرياً.", "en": "Everything explained visually." },
+    "description": { "ar": "اختر موضوعاً. شاهده يتنفّس مشهداً مشهداً.", "en": "Pick a topic. Watch it unfold scene by scene." }
+  },
+  "ui": {
+    "backToHome": { "ar": "العودة للرئيسية", "en": "Back to Home" },
+    "nextStep": { "ar": "الخطوة التالية", "en": "Next Step" },
+    "previousStep": { "ar": "السابقة", "en": "Previous" },
+    "restart": { "ar": "إعادة", "en": "Restart" },
+    "scene": { "ar": "مشهد", "en": "Scene" },
+    "languageToggle": { "ar": "EN", "en": "ع" },
+    "themeToggle": { "ar": "تبديل المظهر", "en": "Toggle theme" },
+    "topicsTitle": { "ar": "المواضيع", "en": "Topics" },
+    "topicsSubtitle": { "ar": "اختر موضوعاً لتبدأ", "en": "Pick a topic to begin" },
+    "registerNow": { "ar": "سجّل الآن", "en": "Register Now" },
+    "openEmail": { "ar": "افتح البريد", "en": "Open Email" },
+    "sendEmail": { "ar": "إرسال البريد", "en": "Send Email" },
+    "officialSupport": { "ar": "الدعم الرسمي", "en": "Official Support" },
+    "affiliateManager": { "ar": "مدير الأفيلييت", "en": "Affiliate Manager" }
+  },
+  "topics": [
+    {
+      "id": "withdraw",
+      "icon": "wallet",
+      "title": { "ar": "سحب العمولة", "en": "Withdraw Commission" },
+      "subtitle": { "ar": "من المتطلبات إلى البريد الإلكتروني", "en": "From requirements to your inbox" },
+      "color": "#10B981",
+      "colorSoft": "rgba(16, 185, 129, 0.35)",
+      "scenes": [
+        { "id": "requirements", "caption": { "ar": "الحد الأدنى للسحب: 30$ ولاعبون نشطون: 6", "en": "Min withdrawal: $30, and 6 active players" } },
+        { "id": "create-account", "caption": { "ar": "أنشئ حساب لاعب جديد على المنصة", "en": "Create a new player account on the platform" } },
+        { "id": "compose-email", "caption": { "ar": "اكتب بريد السحب إلى الدعم", "en": "Compose withdrawal email to support" } },
+        { "id": "send", "caption": { "ar": "أرسل البريد وانتظر الموافقة", "en": "Send email and wait for approval" } },
+        { "id": "approval", "caption": { "ar": "تصلك رسالة Approved ويزيد رصيدك", "en": "Approved email arrives, balance increases" } }
+      ]
+    },
+    {
+      "id": "get-players",
+      "icon": "users",
+      "title": { "ar": "جلب اللاعبين", "en": "How to Get Players" },
+      "subtitle": { "ar": "من الفكرة إلى أول لاعب", "en": "From idea to first player" },
+      "color": "#6366F1",
+      "colorSoft": "rgba(99, 102, 241, 0.35)",
+      "scenes": [
+        { "id": "thinking", "caption": { "ar": "اختر القناة المناسبة لجمهورك", "en": "Pick the right channel for your audience" } },
+        { "id": "create-post", "caption": { "ar": "أنشئ منشوراً وأضف البروموكود", "en": "Create a post and add your promo code" } },
+        { "id": "spread", "caption": { "ar": "ينتشر المنشور، يسجّل اللاعب، يودع", "en": "Post spreads, player signs up, deposits" } },
+        { "id": "dashboard-update", "caption": { "ar": "اللوحة تتحدّث، يرتفع عدّاد العمولة", "en": "Dashboard updates, commission rises" } }
+      ]
+    },
+    {
+      "id": "commission",
+      "icon": "trending-up",
+      "title": { "ar": "نظام العمولة", "en": "Commission System" },
+      "subtitle": { "ar": "نسب العمولة حسب FTD الشهري", "en": "Commission tiers by monthly FTD" },
+      "color": "#EC4899",
+      "colorSoft": "rgba(236, 72, 153, 0.35)",
+      "scenes": [
+        { "id": "table", "caption": { "ar": "كلما زاد FTD الشهري، زادت نسبتك", "en": "More monthly FTD means a higher rate" } },
+        { "id": "graph", "caption": { "ar": "شاهد العمولة تنمو أمامك", "en": "Watch commission grow before your eyes" } }
+      ]
+    },
+    {
+      "id": "register",
+      "icon": "user-plus",
+      "title": { "ar": "تسجيل حساب أفيلييت", "en": "Register Affiliate Account" },
+      "subtitle": { "ar": "تسجيل واقعي + رابط التسجيل", "en": "Realistic registration + register link" },
+      "color": "#8B5CF6",
+      "colorSoft": "rgba(139, 92, 246, 0.35)",
+      "scenes": [
+        { "id": "form", "caption": { "ar": "املأ البيانات واضغط Register", "en": "Fill the form and click Register" } },
+        { "id": "success", "caption": { "ar": "تم إنشاء الحساب. سجّل الآن على الرابط الرسمي", "en": "Account created. Register now at the official link" } }
+      ]
+    },
+    {
+      "id": "change-email",
+      "icon": "mail",
+      "title": { "ar": "تغيير البريد", "en": "Change Email" },
+      "subtitle": { "ar": "طلب آمن عبر البريد", "en": "Secure request via email" },
+      "color": "#06B6D4",
+      "colorSoft": "rgba(6, 182, 212, 0.35)",
+      "scenes": [
+        { "id": "open-new", "caption": { "ar": "افتح حساب البريد الجديد", "en": "Open the new email account" } },
+        { "id": "compose", "caption": { "ar": "اكتب إلى دعم الشركاء", "en": "Compose to partner support" } },
+        { "id": "type", "caption": { "ar": "أدخل البريد القديم والجديد والسبب", "en": "Enter old email, new email, and reason" } },
+        { "id": "send", "caption": { "ar": "أرسل الطلب وانتظر التأكيد", "en": "Send and wait for confirmation" } },
+        { "id": "updated", "caption": { "ar": "يرفع المدير لقطة الشاشة ويُحدَّث البريد", "en": "Manager uploads screenshot, email updated" } }
+      ]
+    },
+    {
+      "id": "demo-account",
+      "icon": "gamepad-2",
+      "title": { "ar": "حساب تجريبي", "en": "Demo Account" },
+      "subtitle": { "ar": "المتطلبات والموافقة والرصيد", "en": "Requirements, approval, and balance" },
+      "color": "#F97316",
+      "colorSoft": "rgba(249, 115, 22, 0.35)",
+      "scenes": [
+        { "id": "audience", "caption": { "ar": "اجمع جمهوراً أو لاعبين نشطين", "en": "Build audience or active players" } },
+        { "id": "requirements", "caption": { "ar": "جمهور كبير أو عدد كافٍ من اللاعبين النشطين", "en": "Large audience OR enough active players" } },
+        { "id": "approval", "caption": { "ar": "تتم الموافقة على طلبك", "en": "Your request is approved" } },
+        { "id": "created", "caption": { "ar": "يُنشأ الحساب التجريبي ويظهر الرصيد", "en": "Demo account created, balance appears" } }
+      ]
+    },
+    {
+      "id": "support",
+      "icon": "life-buoy",
+      "title": { "ar": "الدعم", "en": "Support" },
+      "subtitle": { "ar": "الدعم الرسمي ومدير الأفيلييت", "en": "Official support + affiliate manager" },
+      "color": "#EAB308",
+      "colorSoft": "rgba(234, 179, 8, 0.35)",
+      "scenes": [
+        { "id": "cards", "caption": { "ar": "اختر وسيلة التواصل المناسبة", "en": "Pick the right contact method" } }
+      ]
+    },
+    {
+      "id": "dashboard",
+      "icon": "layout-dashboard",
+      "title": { "ar": "لوحة الأفيلييت", "en": "Dashboard" },
+      "subtitle": { "ar": "جولة في كل أقسام اللوحة", "en": "A tour of every dashboard section" },
+      "color": "#3B82F6",
+      "colorSoft": "rgba(59, 130, 246, 0.35)",
+      "scenes": [
+        { "id": "tour", "caption": { "ar": "كل قسم يضيء بالترتيب مع شرح موجز", "en": "Each section lights up in turn with a short note" } }
+      ]
+    }
+  ]
+}
